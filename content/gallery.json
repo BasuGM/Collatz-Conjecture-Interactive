@@ -1,0 +1,584 @@
+{
+  "categories": [
+    {
+      "id": "shortest",
+      "title": "Shortest journeys",
+      "description": "The quickest descents to 1 among the first few hundred integers.",
+      "entries": [
+        {
+          "slug": "shortest-1",
+          "n": "1",
+          "title": "1",
+          "blurb": "1 reaches 1 in 0 steps. Short orbits are real, and they do not explain the long ones.",
+          "totalStoppingTime": 0,
+          "peak": "1",
+          "status": "reached-1"
+        },
+        {
+          "slug": "shortest-2",
+          "n": "2",
+          "title": "2",
+          "blurb": "2 reaches 1 in 1 step. Short orbits are real, and they do not explain the long ones.",
+          "totalStoppingTime": 1,
+          "peak": "2",
+          "status": "reached-1"
+        },
+        {
+          "slug": "shortest-4",
+          "n": "4",
+          "title": "4",
+          "blurb": "4 reaches 1 in 2 steps. Short orbits are real, and they do not explain the long ones.",
+          "totalStoppingTime": 2,
+          "peak": "4",
+          "status": "reached-1"
+        },
+        {
+          "slug": "shortest-8",
+          "n": "8",
+          "title": "8",
+          "blurb": "8 reaches 1 in 3 steps. Short orbits are real, and they do not explain the long ones.",
+          "totalStoppingTime": 3,
+          "peak": "8",
+          "status": "reached-1"
+        },
+        {
+          "slug": "shortest-16",
+          "n": "16",
+          "title": "16",
+          "blurb": "16 reaches 1 in 4 steps. Short orbits are real, and they do not explain the long ones.",
+          "totalStoppingTime": 4,
+          "peak": "16",
+          "status": "reached-1"
+        },
+        {
+          "slug": "shortest-5",
+          "n": "5",
+          "title": "5",
+          "blurb": "5 reaches 1 in 5 steps. Short orbits are real, and they do not explain the long ones.",
+          "totalStoppingTime": 5,
+          "peak": "16",
+          "status": "reached-1"
+        },
+        {
+          "slug": "shortest-32",
+          "n": "32",
+          "title": "32",
+          "blurb": "32 reaches 1 in 5 steps. Short orbits are real, and they do not explain the long ones.",
+          "totalStoppingTime": 5,
+          "peak": "32",
+          "status": "reached-1"
+        },
+        {
+          "slug": "shortest-10",
+          "n": "10",
+          "title": "10",
+          "blurb": "10 reaches 1 in 6 steps. Short orbits are real, and they do not explain the long ones.",
+          "totalStoppingTime": 6,
+          "peak": "16",
+          "status": "reached-1"
+        }
+      ]
+    },
+    {
+      "id": "longest",
+      "title": "Longest in the tested range",
+      "description": "The longest total stopping times found from 1 through 10,000. This is a census of that interval.",
+      "entries": [
+        {
+          "slug": "longest-6171",
+          "n": "6171",
+          "title": "6,171 takes 261",
+          "blurb": "Inside 1 through 10,000, this start takes 261 steps and peaks at 975,400. The ranking is only a ranking of that range.",
+          "totalStoppingTime": 261,
+          "peak": "975400",
+          "status": "reached-1"
+        },
+        {
+          "slug": "longest-9257",
+          "n": "9257",
+          "title": "9,257 takes 259",
+          "blurb": "Inside 1 through 10,000, this start takes 259 steps and peaks at 975,400. The ranking is only a ranking of that range.",
+          "totalStoppingTime": 259,
+          "peak": "975400",
+          "status": "reached-1"
+        },
+        {
+          "slug": "longest-6943",
+          "n": "6943",
+          "title": "6,943 takes 256",
+          "blurb": "Inside 1 through 10,000, this start takes 256 steps and peaks at 975,400. The ranking is only a ranking of that range.",
+          "totalStoppingTime": 256,
+          "peak": "975400",
+          "status": "reached-1"
+        },
+        {
+          "slug": "longest-7963",
+          "n": "7963",
+          "title": "7,963 takes 251",
+          "blurb": "Inside 1 through 10,000, this start takes 251 steps and peaks at 497,176. The ranking is only a ranking of that range.",
+          "totalStoppingTime": 251,
+          "peak": "497176",
+          "status": "reached-1"
+        },
+        {
+          "slug": "longest-8959",
+          "n": "8959",
+          "title": "8,959 takes 246",
+          "blurb": "Inside 1 through 10,000, this start takes 246 steps and peaks at 497,176. The ranking is only a ranking of that range.",
+          "totalStoppingTime": 246,
+          "peak": "497176",
+          "status": "reached-1"
+        },
+        {
+          "slug": "longest-6591",
+          "n": "6591",
+          "title": "6,591 takes 243",
+          "blurb": "Inside 1 through 10,000, this start takes 243 steps and peaks at 975,400. The ranking is only a ranking of that range.",
+          "totalStoppingTime": 243,
+          "peak": "975400",
+          "status": "reached-1"
+        },
+        {
+          "slug": "longest-9887",
+          "n": "9887",
+          "title": "9,887 takes 241",
+          "blurb": "Inside 1 through 10,000, this start takes 241 steps and peaks at 975,400. The ranking is only a ranking of that range.",
+          "totalStoppingTime": 241,
+          "peak": "975400",
+          "status": "reached-1"
+        },
+        {
+          "slug": "longest-9897",
+          "n": "9897",
+          "title": "9,897 takes 241",
+          "blurb": "Inside 1 through 10,000, this start takes 241 steps and peaks at 481,624. The ranking is only a ranking of that range.",
+          "totalStoppingTime": 241,
+          "peak": "481624",
+          "status": "reached-1"
+        }
+      ]
+    },
+    {
+      "id": "unexpected",
+      "title": "Unexpected trajectories",
+      "description": "Starts whose peak is enormous compared with the number you typed.",
+      "entries": [
+        {
+          "slug": "unexpected-27",
+          "n": "27",
+          "title": "27",
+          "blurb": "27 climbs to 9,232 before it falls. The height is about 342 times the start, which the first few steps do not advertise.",
+          "totalStoppingTime": 111,
+          "peak": "9232",
+          "status": "reached-1"
+        },
+        {
+          "slug": "unexpected-1819",
+          "n": "1819",
+          "title": "1,819",
+          "blurb": "1,819 climbs to 1,276,936 before it falls. The height is about 702 times the start, which the first few steps do not advertise.",
+          "totalStoppingTime": 161,
+          "peak": "1276936",
+          "status": "reached-1"
+        },
+        {
+          "slug": "unexpected-1915",
+          "n": "1915",
+          "title": "1,915",
+          "blurb": "1,915 climbs to 1,276,936 before it falls. The height is about 667 times the start, which the first few steps do not advertise.",
+          "totalStoppingTime": 174,
+          "peak": "1276936",
+          "status": "reached-1"
+        },
+        {
+          "slug": "unexpected-2047",
+          "n": "2047",
+          "title": "2,047",
+          "blurb": "2,047 climbs to 1,276,936 before it falls. The height is about 624 times the start, which the first few steps do not advertise.",
+          "totalStoppingTime": 156,
+          "peak": "1276936",
+          "status": "reached-1"
+        },
+        {
+          "slug": "unexpected-2155",
+          "n": "2155",
+          "title": "2,155",
+          "blurb": "2,155 climbs to 1,276,936 before it falls. The height is about 593 times the start, which the first few steps do not advertise.",
+          "totalStoppingTime": 169,
+          "peak": "1276936",
+          "status": "reached-1"
+        },
+        {
+          "slug": "unexpected-2425",
+          "n": "2425",
+          "title": "2,425",
+          "blurb": "2,425 climbs to 1,276,936 before it falls. The height is about 527 times the start, which the first few steps do not advertise.",
+          "totalStoppingTime": 164,
+          "peak": "1276936",
+          "status": "reached-1"
+        },
+        {
+          "slug": "unexpected-2553",
+          "n": "2553",
+          "title": "2,553",
+          "blurb": "2,553 climbs to 1,276,936 before it falls. The height is about 500 times the start, which the first few steps do not advertise.",
+          "totalStoppingTime": 177,
+          "peak": "1276936",
+          "status": "reached-1"
+        },
+        {
+          "slug": "unexpected-2729",
+          "n": "2729",
+          "title": "2,729",
+          "blurb": "2,729 climbs to 1,276,936 before it falls. The height is about 468 times the start, which the first few steps do not advertise.",
+          "totalStoppingTime": 159,
+          "peak": "1276936",
+          "status": "reached-1"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Record-breaking stopping times",
+      "description": "Starts that set a new length record against every smaller positive integer.",
+      "entries": [
+        {
+          "slug": "records-703",
+          "n": "703",
+          "title": "Record at 703",
+          "blurb": "Counting upward, 703 is the first start whose 170-step journey is longer than every smaller positive integer. Later starts can break the record again.",
+          "totalStoppingTime": 170,
+          "peak": "250504",
+          "status": "reached-1"
+        },
+        {
+          "slug": "records-871",
+          "n": "871",
+          "title": "Record at 871",
+          "blurb": "Counting upward, 871 is the first start whose 178-step journey is longer than every smaller positive integer. Later starts can break the record again.",
+          "totalStoppingTime": 178,
+          "peak": "190996",
+          "status": "reached-1"
+        },
+        {
+          "slug": "records-1161",
+          "n": "1161",
+          "title": "Record at 1,161",
+          "blurb": "Counting upward, 1,161 is the first start whose 181-step journey is longer than every smaller positive integer. Later starts can break the record again.",
+          "totalStoppingTime": 181,
+          "peak": "190996",
+          "status": "reached-1"
+        },
+        {
+          "slug": "records-2223",
+          "n": "2223",
+          "title": "Record at 2,223",
+          "blurb": "Counting upward, 2,223 is the first start whose 182-step journey is longer than every smaller positive integer. Later starts can break the record again.",
+          "totalStoppingTime": 182,
+          "peak": "250504",
+          "status": "reached-1"
+        },
+        {
+          "slug": "records-2463",
+          "n": "2463",
+          "title": "Record at 2,463",
+          "blurb": "Counting upward, 2,463 is the first start whose 208-step journey is longer than every smaller positive integer. Later starts can break the record again.",
+          "totalStoppingTime": 208,
+          "peak": "250504",
+          "status": "reached-1"
+        },
+        {
+          "slug": "records-2919",
+          "n": "2919",
+          "title": "Record at 2,919",
+          "blurb": "Counting upward, 2,919 is the first start whose 216-step journey is longer than every smaller positive integer. Later starts can break the record again.",
+          "totalStoppingTime": 216,
+          "peak": "250504",
+          "status": "reached-1"
+        },
+        {
+          "slug": "records-3711",
+          "n": "3711",
+          "title": "Record at 3,711",
+          "blurb": "Counting upward, 3,711 is the first start whose 237-step journey is longer than every smaller positive integer. Later starts can break the record again.",
+          "totalStoppingTime": 237,
+          "peak": "481624",
+          "status": "reached-1"
+        },
+        {
+          "slug": "records-6171",
+          "n": "6171",
+          "title": "Record at 6,171",
+          "blurb": "Counting upward, 6,171 is the first start whose 261-step journey is longer than every smaller positive integer. Later starts can break the record again.",
+          "totalStoppingTime": 261,
+          "peak": "975400",
+          "status": "reached-1"
+        }
+      ]
+    },
+    {
+      "id": "peaks",
+      "title": "Extraordinary peaks",
+      "description": "The highest values reached before 1, inside 1 through 10,000.",
+      "entries": [
+        {
+          "slug": "peaks-9663",
+          "n": "9663",
+          "title": "Peak 27,114,424",
+          "blurb": "9,663 reaches 27,114,424, the high point of its orbit, on the way to 1. A high peak inside this range is not a claim about all integers.",
+          "totalStoppingTime": 184,
+          "peak": "27114424",
+          "status": "reached-1"
+        },
+        {
+          "slug": "peaks-4591",
+          "n": "4591",
+          "title": "Peak 8,153,620",
+          "blurb": "4,591 reaches 8,153,620, the high point of its orbit, on the way to 1. A high peak inside this range is not a claim about all integers.",
+          "totalStoppingTime": 170,
+          "peak": "8153620",
+          "status": "reached-1"
+        },
+        {
+          "slug": "peaks-6121",
+          "n": "6121",
+          "title": "Peak 8,153,620",
+          "blurb": "6,121 reaches 8,153,620, the high point of its orbit, on the way to 1. A high peak inside this range is not a claim about all integers.",
+          "totalStoppingTime": 173,
+          "peak": "8153620",
+          "status": "reached-1"
+        },
+        {
+          "slug": "peaks-6887",
+          "n": "6887",
+          "title": "Peak 8,153,620",
+          "blurb": "6,887 reaches 8,153,620, the high point of its orbit, on the way to 1. A high peak inside this range is not a claim about all integers.",
+          "totalStoppingTime": 168,
+          "peak": "8153620",
+          "status": "reached-1"
+        },
+        {
+          "slug": "peaks-8161",
+          "n": "8161",
+          "title": "Peak 8,153,620",
+          "blurb": "8,161 reaches 8,153,620, the high point of its orbit, on the way to 1. A high peak inside this range is not a claim about all integers.",
+          "totalStoppingTime": 176,
+          "peak": "8153620",
+          "status": "reached-1"
+        },
+        {
+          "slug": "peaks-9182",
+          "n": "9182",
+          "title": "Peak 8,153,620",
+          "blurb": "9,182 reaches 8,153,620, the high point of its orbit, on the way to 1. A high peak inside this range is not a claim about all integers.",
+          "totalStoppingTime": 171,
+          "peak": "8153620",
+          "status": "reached-1"
+        },
+        {
+          "slug": "peaks-9183",
+          "n": "9183",
+          "title": "Peak 8,153,620",
+          "blurb": "9,183 reaches 8,153,620, the high point of its orbit, on the way to 1. A high peak inside this range is not a claim about all integers.",
+          "totalStoppingTime": 171,
+          "peak": "8153620",
+          "status": "reached-1"
+        },
+        {
+          "slug": "peaks-4255",
+          "n": "4255",
+          "title": "Peak 6,810,136",
+          "blurb": "4,255 reaches 6,810,136, the high point of its orbit, on the way to 1. A high peak inside this range is not a claim about all integers.",
+          "totalStoppingTime": 201,
+          "peak": "6810136",
+          "status": "reached-1"
+        }
+      ]
+    },
+    {
+      "id": "powers",
+      "title": "Powers of two",
+      "description": "The calm orbits: nothing but division by two.",
+      "entries": [
+        {
+          "slug": "powers-2",
+          "n": "2",
+          "title": "2^1",
+          "blurb": "2 is 2^1. Every step divides by 2, so it reaches 1 in exactly 1 steps and never climbs.",
+          "totalStoppingTime": 1,
+          "peak": "2",
+          "status": "reached-1"
+        },
+        {
+          "slug": "powers-4",
+          "n": "4",
+          "title": "2^2",
+          "blurb": "4 is 2^2. Every step divides by 2, so it reaches 1 in exactly 2 steps and never climbs.",
+          "totalStoppingTime": 2,
+          "peak": "4",
+          "status": "reached-1"
+        },
+        {
+          "slug": "powers-16",
+          "n": "16",
+          "title": "2^4",
+          "blurb": "16 is 2^4. Every step divides by 2, so it reaches 1 in exactly 4 steps and never climbs.",
+          "totalStoppingTime": 4,
+          "peak": "16",
+          "status": "reached-1"
+        },
+        {
+          "slug": "powers-64",
+          "n": "64",
+          "title": "2^6",
+          "blurb": "64 is 2^6. Every step divides by 2, so it reaches 1 in exactly 6 steps and never climbs.",
+          "totalStoppingTime": 6,
+          "peak": "64",
+          "status": "reached-1"
+        },
+        {
+          "slug": "powers-256",
+          "n": "256",
+          "title": "2^8",
+          "blurb": "256 is 2^8. Every step divides by 2, so it reaches 1 in exactly 8 steps and never climbs.",
+          "totalStoppingTime": 8,
+          "peak": "256",
+          "status": "reached-1"
+        },
+        {
+          "slug": "powers-1024",
+          "n": "1024",
+          "title": "2^10",
+          "blurb": "1,024 is 2^10. Every step divides by 2, so it reaches 1 in exactly 10 steps and never climbs.",
+          "totalStoppingTime": 10,
+          "peak": "1024",
+          "status": "reached-1"
+        },
+        {
+          "slug": "powers-4096",
+          "n": "4096",
+          "title": "2^12",
+          "blurb": "4,096 is 2^12. Every step divides by 2, so it reaches 1 in exactly 12 steps and never climbs.",
+          "totalStoppingTime": 12,
+          "peak": "4096",
+          "status": "reached-1"
+        },
+        {
+          "slug": "powers-65536",
+          "n": "65536",
+          "title": "2^16",
+          "blurb": "65,536 is 2^16. Every step divides by 2, so it reaches 1 in exactly 16 steps and never climbs.",
+          "totalStoppingTime": 16,
+          "peak": "65536",
+          "status": "reached-1"
+        },
+        {
+          "slug": "powers-1048576",
+          "n": "1048576",
+          "title": "2^20",
+          "blurb": "1,048,576 is 2^20. Every step divides by 2, so it reaches 1 in exactly 20 steps and never climbs.",
+          "totalStoppingTime": 20,
+          "peak": "1048576",
+          "status": "reached-1"
+        }
+      ]
+    },
+    {
+      "id": "patterns",
+      "title": "Mathematical patterns",
+      "description": "Doubling a start adds one even step. A few odd starts fall straight into a power of two.",
+      "entries": [
+        {
+          "slug": "patterns-3",
+          "n": "3",
+          "title": "3",
+          "blurb": "3 reaches 1 in 7 steps and peaks at 16.",
+          "totalStoppingTime": 7,
+          "peak": "16",
+          "status": "reached-1"
+        },
+        {
+          "slug": "patterns-6",
+          "n": "6",
+          "title": "6",
+          "blurb": "6 is even, so the first step is 3. The rest of the orbit is that smaller journey, and the total stopping time is exactly one step longer.",
+          "totalStoppingTime": 8,
+          "peak": "16",
+          "status": "reached-1"
+        },
+        {
+          "slug": "patterns-12",
+          "n": "12",
+          "title": "12",
+          "blurb": "12 is even, so the first step is 6. The rest of the orbit is that smaller journey, and the total stopping time is exactly one step longer.",
+          "totalStoppingTime": 9,
+          "peak": "16",
+          "status": "reached-1"
+        },
+        {
+          "slug": "patterns-24",
+          "n": "24",
+          "title": "24",
+          "blurb": "24 is even, so the first step is 12. The rest of the orbit is that smaller journey, and the total stopping time is exactly one step longer.",
+          "totalStoppingTime": 10,
+          "peak": "24",
+          "status": "reached-1"
+        },
+        {
+          "slug": "patterns-48",
+          "n": "48",
+          "title": "48",
+          "blurb": "48 is even, so the first step is 24. The rest of the orbit is that smaller journey, and the total stopping time is exactly one step longer.",
+          "totalStoppingTime": 11,
+          "peak": "48",
+          "status": "reached-1"
+        },
+        {
+          "slug": "patterns-5",
+          "n": "5",
+          "title": "5",
+          "blurb": "5 is odd, so the next term is 16, a power of two. After that single climb, the sequence only divides by 2.",
+          "totalStoppingTime": 5,
+          "peak": "16",
+          "status": "reached-1"
+        },
+        {
+          "slug": "patterns-10",
+          "n": "10",
+          "title": "10",
+          "blurb": "10 is even, so the first step is 5. The rest of the orbit is that smaller journey, and the total stopping time is exactly one step longer.",
+          "totalStoppingTime": 6,
+          "peak": "16",
+          "status": "reached-1"
+        },
+        {
+          "slug": "patterns-20",
+          "n": "20",
+          "title": "20",
+          "blurb": "20 is even, so the first step is 10. The rest of the orbit is that smaller journey, and the total stopping time is exactly one step longer.",
+          "totalStoppingTime": 7,
+          "peak": "20",
+          "status": "reached-1"
+        },
+        {
+          "slug": "patterns-7",
+          "n": "7",
+          "title": "7",
+          "blurb": "7 reaches 1 in 16 steps and peaks at 52.",
+          "totalStoppingTime": 16,
+          "peak": "52",
+          "status": "reached-1"
+        },
+        {
+          "slug": "patterns-14",
+          "n": "14",
+          "title": "14",
+          "blurb": "14 is even, so the first step is 7. The rest of the orbit is that smaller journey, and the total stopping time is exactly one step longer.",
+          "totalStoppingTime": 17,
+          "peak": "52",
+          "status": "reached-1"
+        }
+      ]
+    }
+  ]
+}
