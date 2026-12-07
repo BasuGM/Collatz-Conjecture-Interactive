@@ -1,9 +1,18 @@
 import type { NextConfig } from "next";
 
+const staticExport = process.env.COLLATZ_STATIC_EXPORT === "1";
+
 const nextConfig: NextConfig = {
   allowedDevOrigins: ["127.0.0.1"],
-  cacheComponents: true,
-  partialPrefetching: true,
+  ...(!staticExport && {
+    cacheComponents: true,
+    partialPrefetching: true,
+  }),
+  ...(staticExport && {
+    output: "export" as const,
+    basePath: process.env.NEXT_PUBLIC_BASE_PATH ?? "",
+    trailingSlash: true,
+  }),
   turbopack: {
     rules: {
       "*.css": {
