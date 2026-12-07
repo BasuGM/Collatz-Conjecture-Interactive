@@ -8,6 +8,8 @@
 
 **Two simple rules. Infinite numbers. One unsolved mystery.** Walk Collatz orbits in the browser with exact arithmetic.
 
+![The Collatz home page: a dark title over real orbits, with 27 drawn in red](docs/images/hero.jpg)
+
 - **Exact steps.** Every term is a `BigInt`. Halving and `3n + 1` never round.
 - **The legendary 27.** 111 steps and a climb to 9,232. Its neighbors, 26 and 28, fall quickly.
 - **A laboratory with a boundary.** A finished run is evidence about the numbers you tried. A limit stops the computation. It does not prove divergence, and a sample does not prove the conjecture.
@@ -22,6 +24,32 @@ npm run dev
 ```
 
 Open [Collatz locally](http://localhost:3000) and choose **Start Exploring**, or go straight to [the orbit of 27](http://localhost:3000/studio?n=27). Playback runs at 0.5×, 1×, 2×, 4×, and 8×. Share keeps the start, the scale, and the speed in the URL.
+
+## Screens
+
+![Studio at the end of the orbit of 27: 111 steps and a peak of 9,232](docs/images/studio.jpg)
+
+The studio, stopped on the last step of 27. The linear chart is the whole finished orbit. Red segments are the odd rule, `3n + 1`. Pale segments are the halvings. The rail is the exact tally: 111 steps, a maximum of 9,232, 41 odd transformations, and 70 even ones. The current value is 1.
+
+![Log-scale race of 26 in red, 27 in blue, and 28 in amber](docs/images/compare.jpg)
+
+26, 27, and 28 on a logarithmic scale. The red and amber orbits are the short neighbors. The blue orbit is 27, still climbing after the other two have already reached 1. One step in the race is one real transformation.
+
+![Reverse tree grown eight steps from 1, with odd branches in red](docs/images/tree.jpg)
+
+The tree, eight steps backward from 1. The pale spine is repeated doubling: 1, 2, 4, 8, 16, and on. The red nodes are odd inverses, including 5 above 16, then 3 and 21. The loop from 1 back to 4 is left out.
+
+![Learn, episode 4, with the cycle 4 to 2 to 1](docs/images/learn.jpg)
+
+Seven short episodes. This one is the cycle itself. 4 halves to 2, 2 halves to 1, and the odd rule sends 1 back to 4. Reaching that loop for one start is a finished journey. It is a fact about that start.
+
+![Gallery shelves, opening with the shortest journeys](docs/images/gallery.jpg)
+
+The gallery is a set of precomputed cards. The first shelf is the shortest descents among the first few hundred integers. Later shelves hold long climbs, record stopping times, high peaks, powers of two, and patterns. Every statistic comes from the same runner as the studio.
+
+![Laboratory census of 1 through 48: scatter, histogram, and heatmap](docs/images/lab.jpg)
+
+The laboratory, after a worker scan of 1 through 48. The scatter is stopping time against the start. The bars show how those times bunch together. The heatmap is the same block, brighter where the finished journey was longer. The picture describes that block alone.
 
 ## One step
 
